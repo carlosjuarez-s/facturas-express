@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__862959c0-c813-4082-8276-c811cd5ddfc4__notion-search",
+      "mcp__862959c0-c813-4082-8276-c811cd5ddfc4__notion-fetch"
+    ]
+  }
+}
